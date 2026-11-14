@@ -1,5 +1,5 @@
 // NAME: Melior
-// AUTHOR: Pandador
+// AUTHOR: Illocean
 // DESCRIPTION: Lists your playlists containing a specific track in a popup without hijacking Spotify pages
 // VERSION: 3.1.0-local
 
